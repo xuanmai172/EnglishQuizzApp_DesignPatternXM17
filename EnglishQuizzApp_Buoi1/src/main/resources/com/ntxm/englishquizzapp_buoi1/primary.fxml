@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+
+<VBox fx:id="cbThemes" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="426.0" prefWidth="305.0" styleClass="Container" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ntxm.englishquizzapp_buoi1.PrimaryController">
+   <children>
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="QUIZZ APP">
+         <styleClass>
+            <String fx:value="Container" />
+            <String fx:value="Subject" />
+         </styleClass>
+      </Text>
+      <Button mnemonicParsing="false" onAction="#manageQuestions" styleClass="Button" text="Quản lý câu hỏi" />
+      <Button ellipsisString="" layoutX="10.0" layoutY="27.0" mnemonicParsing="false" onAction="#practice" styleClass="Button" text="Luyện tập" />
+      <Button ellipsisString="Luyện tập" layoutX="10.0" layoutY="52.0" mnemonicParsing="false" onAction="#exam" styleClass="Button" text="Luyện thi" />
+      <ComboBox onAction="#changeTheme" prefWidth="150.0" styleClass="Button" />
+   </children>
+   <stylesheets>
+      <URL value="@light.css" />
+      <URL value="@dark.css" />
+      <URL value="@style.css" />
+   </stylesheets>
+</VBox>
